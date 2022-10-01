@@ -21,3 +21,7 @@ Esta inversión se va amortizando a medida que los modelos y las transformacione
 **Mejoras en la comunicación entre los desarrolladores:** Los modelos facilitan el entendimiento del sistema por parte de los distintos desarrolladores. Esto  da origen a discusiones más productivas y permite mejorar los diseños. 
 
 **Captura de la experiencia:** las organizaciones y los proyectos frecuentemente dependen de expertos clave quienes toman las decisiones respecto al sistema. Al capturar su experiencia en los modelos y en las transformaciones, otros miembros del equipo pueden aprovecharla sin requerir su presencia. Además este conocimiento se mantiene aún cuando los expertos se alejen de la organización.
+
+**Los modelos son productos de larga duración:** Con MDD los modelos son productos importantes que capturan lo que el sistema informático de la organización hace. Los modelos de alto nivel son resistentes a los cambios a nivel plataforma y sólo sufren cambios cuando lo hacen los requisitos del negocio.
+
+**Posibilidad de demorar las decisiones tecnológicas:** En MDD las primeras etapas del desarrollo se focalizan en las actividades de modelado. Esto significa que es posible demorar la elección de una plataforma tecnológica específica o una versión de producto hasta más adelante cuando se disponga de información que permita realizar una elección más adecuada.
