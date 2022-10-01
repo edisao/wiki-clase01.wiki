@@ -1,5 +1,12 @@
 ## El ciclo de vida dirigido por modelos
-El ciclo de vida dirigido por modelos es similar al tradicional su diferencia radica en el tipo de artefactos(modelos formales) que se crean el el proceso de desarrollo.
+El ciclo de vida dirigido por modelos es similar al tradicional su diferencia radica en el tipo de artefactos(modelos formales comprendidos por el computador) que se crean el el proceso de desarrollo.
+Tipo de modelos:
+* CIMs.-Modelos con alto nivel de abstracción
+* PMIs.-Modelos independientes de cualquier tecnología de implementación.
+* PSMs.-Modelos que especifican el sistema en términos de construcciones
+* IMs.- Modelos que representan el código fuente
+
+En el MDD las transformaciones de modelo a modelo o código son siempre ejecutadas por herramientas, como ejemplos tenemos transformación de PSM a código y la transformación entre modelos por ejemplo de un PIM a PSM de manera automatizada lo que hace novedoso este tipo de desarrollo de software.
 
 ## Orígenes de MDD 
 MDD define un nuevo paradigma para el desarrollo de software, sus principios fundamentales no constituyen realmente nuevas ideas sino que son reformulaciones y asociaciones de ideas anteriores.
