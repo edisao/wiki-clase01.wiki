@@ -7,8 +7,6 @@ Tipo de modelos:
 * IMs.- Modelos que representan el código fuente
 
 En el MDD las transformaciones de modelo a modelo o código son siempre ejecutadas por herramientas, como ejemplos tenemos transformación de PSM a código y la transformación entre modelos por ejemplo de un PIM a PSM de manera automatizada lo que hace novedoso este tipo de desarrollo de software.
-Un ejemplo de lo antes mencionado se muestra en la siguiente imagen:
-![tranformaciones en MDD](https://ibb.co/hHTKKRm)
 
 ## Orígenes de MDD 
 MDD define un nuevo paradigma para el desarrollo de software, sus principios fundamentales no constituyen realmente nuevas ideas sino que son reformulaciones y asociaciones de ideas anteriores.
