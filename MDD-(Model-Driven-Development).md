@@ -7,3 +7,17 @@ MDD define un nuevo paradigma para el desarrollo de software, sus principios fun
 **MDD** es la evolución natural de la ingeniería de software basada en modelos enriquecida mediante el agregado de transformaciones automáticas entre modelos.
 
 ## Beneficios de MDD
+**Incremento en la productividad:** MDD reduce los costos de desarrollo de software mediante la generación automática del código y otros artefactos a partir de los modelos, incrementando asi la productividad de los desarrolladores. 
+
+**Adaptación a los cambios tecnológicos:** El progreso de la tecnología hace que los componentes de software se vuelvan obsoletos rápidamente, MDD ayuda a solucionar este problema a través de una arquitectura fácil de mantener donde los cambios se implementan rápida y consistentemente, habilitando una migración eficiente de los componentes hacia las nuevas tecnologías. 
+
+**Consistencia:** A través de la automatización MDD favorece la generación consistente de los artefactos, minimizando los errores frente a la  aplicación manual de las prácticas de codificación y diseño.
+
+**Re-uso:** En MDD se invierte en el desarrollo de modelos y transformaciones.
+Esta inversión se va amortizando a medida que los modelos y las transformaciones son re-usados. Por otra parte el re-uso de artefactos ya probados incrementa la confianza en el desarrollo de nuevas funcionalidades y reduce los riesgos ya que los temas técnicos han sido previamente resueltos.
+
+**Mejoras en la comunicación con los usuarios:** los modelos omiten detalles de implementación que no son relevantes para entender el comportamiento lógico del sistema. Los modelos están más cerca del dominio del problema, reduciendo la brecha semántica entre los conceptos que son entendidos por los usuarios y el lenguaje en el cual se expresa la solución.
+
+**Mejoras en la comunicación entre los desarrolladores:** Los modelos facilitan el entendimiento del sistema por parte de los distintos desarrolladores. Esto  da origen a discusiones más productivas y permite mejorar los diseños. 
+
+**Captura de la experiencia:** las organizaciones y los proyectos frecuentemente dependen de expertos clave quienes toman las decisiones respecto al sistema. Al capturar su experiencia en los modelos y en las transformaciones, otros miembros del equipo pueden aprovecharla sin requerir su presencia. Además este conocimiento se mantiene aún cuando los expertos se alejen de la organización.
