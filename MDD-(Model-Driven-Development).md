@@ -9,7 +9,7 @@ Tipo de modelos:
 En el MDD las transformaciones de modelo a modelo o código son siempre ejecutadas por herramientas, como ejemplos tenemos transformación de PSM a código y la transformación entre modelos por ejemplo de un PIM a PSM de manera automatizada lo que hace novedoso este tipo de desarrollo de software.
 ![Los tres pasos principales en el proceso de desarrollo MDD](https://github.com/edisao/wiki-clase01/blob/main/pasos%20del%20desarrollo%20MDD.png)
 
-**Imagen 1.-**Los tres pasos principales en el proceso de desarrollo MDD
+**Imagen 1**Los tres pasos principales en el proceso de desarrollo MDD
 ## Orígenes de MDD 
 MDD define un nuevo paradigma para el desarrollo de software, sus principios fundamentales no constituyen realmente nuevas ideas sino que son reformulaciones y asociaciones de ideas anteriores.
 
